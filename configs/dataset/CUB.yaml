@@ -1,0 +1,14 @@
+_target_: src.CBM_benchmark.datasets.CUBDatasetBuilder
+data_root: ???
+processed_data_root: ???
+batch_size: 256
+num_workers: 0
+pin_memory: true
+split: test
+num_classes: 200
+num_concepts: 112
+
+transform_builder:
+  _target_: src.CBM_benchmark.datasets.build_transforms
+  params: ${model.transform_params}
+  train: false

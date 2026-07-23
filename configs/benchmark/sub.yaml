@@ -1,0 +1,3 @@
+_target_: src.CBM_benchmark.benchmarks.SUB.run_sub_benchmark
+benchmark_root: benchmarks/sub
+mode: s_plus

@@ -1,0 +1,33 @@
+# configs/config.yaml
+defaults:
+  - dataset: CUB
+  # - model: ${dataset}/vanilla_cbm  # Use dataset name for model
+  - model: cem  # Use dataset name for model
+  - benchmark: epg  # Select the EPG benchmark by default
+  - _self_
+
+# model_name: ${hydra.choices.model}
+seed: 42
+device: cuda
+
+experiment:
+  run_subdir: ${seed}
+
+debug: false
+
+activation_collection:
+  output_dir: ???
+
+unsupervised_linear_probe:
+  activations_path: null
+  output_dir: null
+  epochs: 20
+  batch_size: 512
+  lr: 0.001
+  weight_decay: 0.0
+  device: ${device}
+  seed: ${seed}
+
+hydra:
+  run:
+    dir: outputs/${now:%Y-%m-%d}/${now:%H-%M-%S}

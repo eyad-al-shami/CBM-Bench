@@ -1,0 +1,31 @@
+_target_: src.CBM_benchmark.models.supervised.S_CBM.CUB.scbm.get_model
+pretrained_model_path: ???
+name: mcbm
+num_concepts: ${dataset.num_concepts}
+num_classes: ${dataset.num_classes}
+attribution_method: "gradcam"
+tag: 'mcbm'
+concept_learning: 'mcbm'
+head_arch: 'linear'
+encoder_arch: 'resnet50'
+training_mode: 'joint'
+learning_rate: 0.0001
+
+# MCBM parameters
+beta: 0.1
+gamma: 0.3
+var_z: 1.0
+rep_loss_weight: 0.2
+z_mapping_scale: 6.0
+z_mapping_bias: -3.0
+concept_hidden_dims: null
+z_dim_per_concept: 1
+
+transform_params:
+  resize: 310
+  input_size: 299
+  normalize:
+    mean: [0.485, 0.456, 0.406]
+    std:  [0.229, 0.224, 0.225]
+  interpolation: "bilinear"
+  to_rgb: true

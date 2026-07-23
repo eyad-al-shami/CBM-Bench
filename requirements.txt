@@ -1,0 +1,14 @@
+captum
+datasets
+hydra-core
+matplotlib
+numpy
+omegaconf
+Pillow
+pycocotools
+scikit-learn
+scipy
+torch
+torchvision
+tqdm
+transformers

@@ -1,0 +1,9 @@
+# configs/benchmark/semantic_coherence.yaml
+_target_: src.CBM_benchmark.benchmarks.semantic_coherence.run_semantic_coherence
+benchmark_root: "benchmarks/semantic_coherence"
+attribution_method: "gradcam"
+dino_model_id: "facebook/dinov2-large"
+anyup_repo_or_dir: null
+anyup_q_chunk_size: 256
+local_files_only: false
+epsilon: 1.0e-6

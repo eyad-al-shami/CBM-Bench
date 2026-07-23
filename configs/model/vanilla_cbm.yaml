@@ -1,0 +1,19 @@
+_target_: src.CBM_benchmark.models.supervised.S_CBM.CUB.scbm.get_model
+pretrained_model_path: ???
+name: vanilla_cbm
+num_concepts: ${dataset.num_concepts}
+num_classes: ${dataset.num_classes}
+attribution_method: "gradcam"
+concept_learning: 'soft'
+head_arch: 'linear'
+encoder_arch: 'resnet50'
+training_mode: 'joint'
+
+transform_params:
+  resize: 256
+  input_size: 224
+  normalize:
+    mean: [0.485, 0.456, 0.406]
+    std:  [0.229, 0.224, 0.225]
+  interpolation: "bilinear"
+  to_rgb: true

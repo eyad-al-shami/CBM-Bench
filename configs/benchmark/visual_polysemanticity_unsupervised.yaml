@@ -1,0 +1,13 @@
+_target_: src.CBM_benchmark.benchmarks.visual_polysemanticity.visual_polysemanticity_unsupervised.run_visual_polysemanticity_unsupervised
+benchmark_root: "benchmarks/visual_polysemanticity"
+images_per_concept: 15
+dino_model_id: "facebook/dinov2-large"
+anyup_repo_or_dir: null
+anyup_q_chunk_size: 256
+max_k: 6
+min_cluster_size: 3
+silhouette_threshold: 0.2
+feature_batch_size: 4
+device: ${device}
+local_files_only: false
+seed: ${seed}

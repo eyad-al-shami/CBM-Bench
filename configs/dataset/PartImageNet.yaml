@@ -1,0 +1,23 @@
+_target_: src.CBM_benchmark.datasets.PartImageNet.PartImageNetDatasetBuilder
+
+dataset_root: ???
+part_annotation_files:
+  train: "train/train.json"
+  val: "val/val.json"
+  test: "test/test.json"
+whole_annotation_files:
+  train: "train_whole/train.json"
+  val: "val_whole/val.json"
+  test: "test_whole/test.json"
+
+split: test
+batch_size: 256
+num_workers: 0
+pin_memory: true
+num_concepts: 40
+num_classes: 158
+
+transform_builder:
+  _target_: src.CBM_benchmark.datasets.build_transforms
+  params: ${model.transform_params}
+  train: false

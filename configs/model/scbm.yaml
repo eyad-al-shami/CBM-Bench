@@ -1,0 +1,27 @@
+_target_: src.CBM_benchmark.models.supervised.S_CBM.CUB.scbm.get_model
+pretrained_model_path: ???
+name: scbm
+num_concepts: ${dataset.num_concepts}
+num_classes: ${dataset.num_classes}
+attribution_method: "gradcam"
+tag: 'scbm'
+concept_learning: 'hard' # Characteristics of concept bottleneck, either hard {0,1}, or soft logits ['hard', 'soft']. Note that we never explored the soft variant.
+head_arch: 'linear'
+encoder_arch: 'resnet50'
+training_mode: 'joint'
+num_monte_carlo: 100
+j_epochs: 300
+t_epochs: 100
+cov_type: 'amortized'
+learning_rate: 0.0001
+
+straight_through: True
+
+transform_params:
+  resize: 310
+  input_size: 299
+  normalize:
+    mean: [0.485, 0.456, 0.406]
+    std:  [0.229, 0.224, 0.225]
+  interpolation: "bilinear"
+  to_rgb: true

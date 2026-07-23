@@ -1,0 +1,11 @@
+_target_: src.CBM_benchmark.benchmarks.semantic_coherence.semantic_coherence_unsupervised_label_free.run_semantic_coherence_unsupervised_label_free
+name: "semantic_coherence_unsupervised_label_free"
+benchmark_root: "benchmarks/semantic_coherence"
+seed: ${seed}
+method_token: "unsupervised_native"
+dino_model_id: "facebook/dinov2-large"
+device: ${device}
+attribution_sub_batch_size: 16
+min_samples_for_score: 2
+resume_checkpoint_path: null
+checkpoint_every_images: 100

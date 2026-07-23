@@ -1,0 +1,9 @@
+_target_: src.CBM_benchmark.benchmarks.completeness.output_completeness_unsupervised.run_output_completeness_unsupervised
+benchmark_root: "benchmarks/output_completeness"
+probe_dir: ???
+device: ${device}
+ranking_phase: "val"
+save_ranking: true
+step: 1
+metric: "accuracy"
+seed: ${seed}

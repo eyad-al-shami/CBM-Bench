@@ -1,0 +1,4 @@
+_target_: src.CBM_benchmark.benchmarks.information_leakage.run_ctl_benchmark
+benchmark_root: benchmarks/ctl
+n_neighbors: 3
+repeats: 5

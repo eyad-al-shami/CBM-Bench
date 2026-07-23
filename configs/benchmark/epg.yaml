@@ -1,0 +1,4 @@
+_target_: src.CBM_benchmark.benchmarks.EPG.EPG.run_epg_benchmark
+results_folder: "benchmarks/epg/results"
+epsilon: 1e-6
+attribution_method: "gradcam"

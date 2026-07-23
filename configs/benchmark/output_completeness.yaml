@@ -1,0 +1,3 @@
+_target_: src.CBM_benchmark.benchmarks.completeness.output_completeness.run_output_completeness_benchmark
+benchmark_root: benchmarks/output_completeness/supervised
+ranking_phase: val

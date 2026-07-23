@@ -1,0 +1,2 @@
+_target_: src.CBM_benchmark.benchmarks.disentanglement.dictionary_incoherence_unsupervised.run_dictionary_incoherence_benchmark_unsupervised
+results_folder: "benchmarks/dictionary_incoherence/unsupervised/results"
