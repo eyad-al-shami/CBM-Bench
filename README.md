@@ -1,6 +1,6 @@
 # Benchmarking Concept Bottleneck Models
 
-Code for the paper **“Benchmarking CBMs”**.
+Code for the paper **“CBM-Bench”**.
 
 This repository evaluates supervised and unsupervised concept bottleneck
 models (CBMs). Model-specific behavior stays in a small adapter; the benchmark
